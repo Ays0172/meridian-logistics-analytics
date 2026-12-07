@@ -111,7 +111,8 @@
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactBooking/year=2026/month=12/part-20261203-00.parquet",
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactBooking/year=2026/month=12/part-20261204-00.parquet",
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactBooking/year=2026/month=12/part-20261205-00.parquet",
-      "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactBooking/year=2026/month=12/part-20261206-00.parquet"
+      "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactBooking/year=2026/month=12/part-20261206-00.parquet",
+      "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactBooking/year=2026/month=12/part-20261207-00.parquet"
     ],
     "FactContainerMove": [
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactContainerMove/year=2026/month=08/part-20260821-00.parquet",
@@ -221,7 +222,8 @@
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactContainerMove/year=2026/month=12/part-20261203-00.parquet",
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactContainerMove/year=2026/month=12/part-20261204-00.parquet",
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactContainerMove/year=2026/month=12/part-20261205-00.parquet",
-      "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactContainerMove/year=2026/month=12/part-20261206-00.parquet"
+      "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactContainerMove/year=2026/month=12/part-20261206-00.parquet",
+      "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactContainerMove/year=2026/month=12/part-20261207-00.parquet"
     ],
     "FactFreightCharge": [
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactFreightCharge/year=2026/month=08/part-20260821-00.parquet",
@@ -331,7 +333,8 @@
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactFreightCharge/year=2026/month=12/part-20261203-00.parquet",
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactFreightCharge/year=2026/month=12/part-20261204-00.parquet",
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactFreightCharge/year=2026/month=12/part-20261205-00.parquet",
-      "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactFreightCharge/year=2026/month=12/part-20261206-00.parquet"
+      "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactFreightCharge/year=2026/month=12/part-20261206-00.parquet",
+      "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactFreightCharge/year=2026/month=12/part-20261207-00.parquet"
     ],
     "FactInventorySnapshot": [
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactInventorySnapshot/year=2026/month=08/part-20260821-00.parquet",
@@ -441,7 +444,8 @@
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactInventorySnapshot/year=2026/month=12/part-20261203-00.parquet",
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactInventorySnapshot/year=2026/month=12/part-20261204-00.parquet",
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactInventorySnapshot/year=2026/month=12/part-20261205-00.parquet",
-      "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactInventorySnapshot/year=2026/month=12/part-20261206-00.parquet"
+      "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactInventorySnapshot/year=2026/month=12/part-20261206-00.parquet",
+      "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactInventorySnapshot/year=2026/month=12/part-20261207-00.parquet"
     ],
     "FactPortCall": [
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactPortCall/year=2026/month=08/part-20260821-00.parquet",
@@ -551,7 +555,8 @@
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactPortCall/year=2026/month=12/part-20261203-00.parquet",
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactPortCall/year=2026/month=12/part-20261204-00.parquet",
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactPortCall/year=2026/month=12/part-20261205-00.parquet",
-      "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactPortCall/year=2026/month=12/part-20261206-00.parquet"
+      "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactPortCall/year=2026/month=12/part-20261206-00.parquet",
+      "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactPortCall/year=2026/month=12/part-20261207-00.parquet"
     ],
     "FactShipment": [
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactShipment/year=2026/month=08/part-20260821-00.parquet",
@@ -661,7 +666,8 @@
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactShipment/year=2026/month=12/part-20261203-00.parquet",
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactShipment/year=2026/month=12/part-20261204-00.parquet",
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactShipment/year=2026/month=12/part-20261205-00.parquet",
-      "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactShipment/year=2026/month=12/part-20261206-00.parquet"
+      "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactShipment/year=2026/month=12/part-20261206-00.parquet",
+      "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactShipment/year=2026/month=12/part-20261207-00.parquet"
     ],
     "FactShipmentMilestone": [
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactShipmentMilestone/year=1900/month=01/part-20260821-00.parquet",
@@ -772,6 +778,7 @@
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactShipmentMilestone/year=1900/month=01/part-20261204-00.parquet",
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactShipmentMilestone/year=1900/month=01/part-20261205-00.parquet",
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactShipmentMilestone/year=1900/month=01/part-20261206-00.parquet",
+      "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactShipmentMilestone/year=1900/month=01/part-20261207-00.parquet",
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactShipmentMilestone/year=2026/month=08/part-20260821-00.parquet",
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactShipmentMilestone/year=2026/month=08/part-20260822-00.parquet",
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactShipmentMilestone/year=2026/month=08/part-20260823-00.parquet",
@@ -879,7 +886,8 @@
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactShipmentMilestone/year=2026/month=12/part-20261203-00.parquet",
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactShipmentMilestone/year=2026/month=12/part-20261204-00.parquet",
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactShipmentMilestone/year=2026/month=12/part-20261205-00.parquet",
-      "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactShipmentMilestone/year=2026/month=12/part-20261206-00.parquet"
+      "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactShipmentMilestone/year=2026/month=12/part-20261206-00.parquet",
+      "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactShipmentMilestone/year=2026/month=12/part-20261207-00.parquet"
     ],
     "FactTransportLeg": [
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactTransportLeg/year=2026/month=08/part-20260821-00.parquet",
@@ -989,7 +997,8 @@
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactTransportLeg/year=2026/month=12/part-20261203-00.parquet",
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactTransportLeg/year=2026/month=12/part-20261204-00.parquet",
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactTransportLeg/year=2026/month=12/part-20261205-00.parquet",
-      "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactTransportLeg/year=2026/month=12/part-20261206-00.parquet"
+      "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactTransportLeg/year=2026/month=12/part-20261206-00.parquet",
+      "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactTransportLeg/year=2026/month=12/part-20261207-00.parquet"
     ],
     "FactWarehouseTask": [
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactWarehouseTask/year=2026/month=08/part-20260821-00.parquet",
@@ -1099,7 +1108,8 @@
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactWarehouseTask/year=2026/month=12/part-20261203-00.parquet",
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactWarehouseTask/year=2026/month=12/part-20261204-00.parquet",
       "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactWarehouseTask/year=2026/month=12/part-20261205-00.parquet",
-      "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactWarehouseTask/year=2026/month=12/part-20261206-00.parquet"
+      "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactWarehouseTask/year=2026/month=12/part-20261206-00.parquet",
+      "https://raw.githubusercontent.com/Ays0172/meridian-logistics-analytics/main/02_data/raw/FactWarehouseTask/year=2026/month=12/part-20261207-00.parquet"
     ]
   }
 }
