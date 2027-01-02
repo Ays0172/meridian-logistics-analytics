@@ -1,7 +1,7 @@
 {
   "history_start": "2021-08-21",
   "history_end": "2026-08-20",
-  "last_appended_date": "2027-01-01",
+  "last_appended_date": "2027-01-02",
   "daily_rows": {
     "FactBooking": 313.96,
     "FactShipment": 269.11,
@@ -7841,6 +7841,64 @@
           "FactTransportLeg": "live:FactTransportLeg:2027-01-01",
           "FactWarehouseTask": "live:FactWarehouseTask:2027-01-01",
           "FactInventorySnapshot": "live:FactInventorySnapshot:2027-01-01"
+        }
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "files": {
+        "FactBooking": [
+          "/home/runner/work/meridian-logistics-analytics/meridian-logistics-analytics/02_data/raw/FactBooking/year=2027/month=01/part-20270102-00.parquet"
+        ],
+        "FactShipment": [
+          "/home/runner/work/meridian-logistics-analytics/meridian-logistics-analytics/02_data/raw/FactShipment/year=2027/month=01/part-20270102-00.parquet"
+        ],
+        "FactShipmentMilestone": [
+          "/home/runner/work/meridian-logistics-analytics/meridian-logistics-analytics/02_data/raw/FactShipmentMilestone/year=1900/month=01/part-20270102-00.parquet",
+          "/home/runner/work/meridian-logistics-analytics/meridian-logistics-analytics/02_data/raw/FactShipmentMilestone/year=2027/month=01/part-20270102-00.parquet"
+        ],
+        "FactContainerMove": [
+          "/home/runner/work/meridian-logistics-analytics/meridian-logistics-analytics/02_data/raw/FactContainerMove/year=2027/month=01/part-20270102-00.parquet"
+        ],
+        "FactFreightCharge": [
+          "/home/runner/work/meridian-logistics-analytics/meridian-logistics-analytics/02_data/raw/FactFreightCharge/year=2027/month=01/part-20270102-00.parquet"
+        ],
+        "FactTransportLeg": [
+          "/home/runner/work/meridian-logistics-analytics/meridian-logistics-analytics/02_data/raw/FactTransportLeg/year=2027/month=01/part-20270102-00.parquet"
+        ],
+        "FactWarehouseTask": [
+          "/home/runner/work/meridian-logistics-analytics/meridian-logistics-analytics/02_data/raw/FactWarehouseTask/year=2027/month=01/part-20270102-00.parquet"
+        ],
+        "FactPortCall": [
+          "/home/runner/work/meridian-logistics-analytics/meridian-logistics-analytics/02_data/raw/FactPortCall/year=2027/month=01/part-20270102-00.parquet"
+        ],
+        "FactInventorySnapshot": [
+          "/home/runner/work/meridian-logistics-analytics/meridian-logistics-analytics/02_data/raw/FactInventorySnapshot/year=2027/month=01/part-20270102-00.parquet"
+        ]
+      },
+      "rows": {
+        "FactBooking": 250,
+        "FactShipment": 214,
+        "FactShipmentMilestone": 214,
+        "FactContainerMove": 845,
+        "FactFreightCharge": 701,
+        "FactTransportLeg": 190,
+        "FactWarehouseTask": 321,
+        "FactPortCall": 57,
+        "FactInventorySnapshot": 428
+      },
+      "seeds": {
+        "master_seed": 20260824,
+        "labels": {
+          "FactBooking": "live:FactBooking:2027-01-02",
+          "FactShipment": "live:FactShipment:2027-01-02",
+          "FactShipmentMilestone": "live:FactShipmentMilestone:2027-01-02",
+          "FactPortCall": "live:FactPortCall:2027-01-02",
+          "FactContainerMove": "live:FactContainerMove:2027-01-02",
+          "FactFreightCharge": "live:FactFreightCharge:2027-01-02",
+          "FactTransportLeg": "live:FactTransportLeg:2027-01-02",
+          "FactWarehouseTask": "live:FactWarehouseTask:2027-01-02",
+          "FactInventorySnapshot": "live:FactInventorySnapshot:2027-01-02"
         }
       }
     }
